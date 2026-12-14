@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-14",
+  "stage": "open",
+  "model": "sg-1",
+  "generated_utc": "2026-12-14T14:51:01Z",
+  "oi_new": false,
+  "nq_ndx_from": "qqq",
+  "anchor": {
+    "time_et": "09:35",
+    "nq": 26793.5,
+    "ndx": 26508.43359375,
+    "qqq": 645.2100219726562,
+    "anchor_at": "2026-12-14T09:35-05:00",
+    "nq_contract": "NQH27",
+    "nq_minus_ndx": 285.07,
+    "ndx_per_qqq": 41.085,
+    "es": 7165.0,
+    "spx": 7096.81005859375,
+    "spy": 708.739990234375,
+    "es_contract": "ESH27",
+    "es_minus_spx": 68.19,
+    "spx_per_spy": 10.0133
+  },
+  "nq": {
+    "ndx": {
+      "call_wall": 26990.25,
+      "call_wall_2": 28222.75,
+      "put_wall": 26579.5,
+      "put_wall_2": 26168.5,
+      "gamma_flip": 27492.0
+    },
+    "qqq": {
+      "call_wall": 26990.25,
+      "call_wall_2": 28222.75,
+      "put_wall": 26579.5,
+      "put_wall_2": 26168.5,
+      "gamma_flip": 27492.0
+    }
+  },
+  "ndx_error": "NDX levels are not computed; NQ levels come from QQQ.",
+  "qqq": {
+    "spot": 645.2100219726562,
+    "call_wall": 650.0,
+    "call_wall_2": 680.0,
+    "put_wall": 640.0,
+    "put_wall_2": 630.0,
+    "gamma_flip": 662.2131070632588,
+    "call_wall_gex_bn": 0.557,
+    "call_wall_2_gex_bn": 0.538,
+    "put_wall_gex_bn": 0.812,
+    "put_wall_2_gex_bn": 0.626,
+    "net_gex_bn": -4.324,
+    "contracts": 7620,
+    "expiries": 30,
+    "oi_total": 14370153,
+    "oi_date": "2026-12-10"
+  },
+  "es": {
+    "spx": {
+      "call_wall": 8068.25,
+      "call_wall_2": 7268.25,
+      "put_wall": 7068.25,
+      "put_wall_2": 6968.25,
+      "gamma_flip": 7454.75
+    },
+    "spy": {
+      "call_wall": 7177.5,
+      "call_wall_2": 7378.0,
+      "put_wall": 7077.5,
+      "put_wall_2": 6977.25,
+      "gamma_flip": 7382.25
+    }
+  },
+  "spx": {
+    "spot": 7096.81005859375,
+    "call_wall": 8000.0,
+    "call_wall_2": 7200.0,
+    "put_wall": 7000.0,
+    "put_wall_2": 6900.0,
+    "gamma_flip": 7386.615188912279,
+    "call_wall_gex_bn": 9.553,
+    "call_wall_2_gex_bn": 5.378,
+    "put_wall_gex_bn": 67.344,
+    "put_wall_2_gex_bn": 6.216,
+    "net_gex_bn": -80.482,
+    "contracts": 22526,
+    "expiries": 49,
+    "oi_total": 24899564,
+    "oi_date": "2026-12-10"
+  },
+  "spy": {
+    "spot": 708.739990234375,
+    "call_wall": 710.0,
+    "call_wall_2": 730.0,
+    "put_wall": 700.0,
+    "put_wall_2": 690.0,
+    "gamma_flip": 730.428977423149,
+    "call_wall_gex_bn": 0.492,
+    "call_wall_2_gex_bn": 0.459,
+    "put_wall_gex_bn": 1.892,
+    "put_wall_2_gex_bn": 0.82,
+    "net_gex_bn": -10.256,
+    "contracts": 8592,
+    "expiries": 31,
+    "oi_total": 16452212,
+    "oi_date": "2026-12-10"
+  },
+  "notes": "Call wall / put wall = strike above / below spot with the largest call / put dollar gamma, across every expiration; *_2 is the runner-up strike, often nearly tied (compare the *_gex_bn values). Gamma flip = SteelyGamma's estimate of the spot where net dealer gamma (long calls, short puts) crosses zero; other providers' flips differ. Open interest is from the prior session (oi_new = false means it had not yet updated at run time; oi_date, when present, is the session it was counted for). stage premarket (about 08:30 ET) is replaced by stage open (about 09:50 ET), anchored at 09:35. nq.* are the NDX and QQQ levels mapped to the anchor's NQ contract; es.* are the SPX and SPY levels mapped to the anchor's ES contract (es_error instead when they could not be computed). model sg-1 names the method of the levels above. sg2 holds the next method (sg-2), published beside them for comparison: one clock (valued_at), one forward per settlement, levels by expiry bucket (0dte, week, month, later, all), walls above/below spot and anywhere within 10%, the absolute-gamma strike, and the flip under three dealer-position assumptions (A as above; B and C reverse options settling within 7 days); flip_uncertain and flip_band mark where they disagree by more than 0.25% of spot. A premarket anchor_stale = true means the futures price it was estimated from is over 30 minutes old (anchor_at, anchor_age_min). Not trading advice. latest.json: no NDX levels are computed now, so nq.ndx holds the QQQ-based NQ levels (nq_ndx_from = qqq), the same as nq.qqq; ndx_error says NDX is absent."
+}
