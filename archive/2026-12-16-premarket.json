@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-16",
+  "stage": "premarket",
+  "model": "sg-1",
+  "generated_utc": "2026-12-16T13:30:43Z",
+  "oi_new": false,
+  "nq_ndx_from": "qqq",
+  "anchor": {
+    "time_et": "08:21",
+    "nq": 26354.5,
+    "ndx": 26079.21,
+    "qqq": 634.885,
+    "estimated_from": "2026-12-15 16:00 close",
+    "anchor_at": "2026-12-16T08:21-05:00",
+    "anchor_age_min": 9,
+    "nq_contract": "NQH27",
+    "nq_minus_ndx": 275.29,
+    "ndx_per_qqq": 41.0771,
+    "es": 6994.75,
+    "spx": 6930.26,
+    "spy": 692.176,
+    "es_time_et": "08:21",
+    "es_anchor_at": "2026-12-16T08:21-05:00",
+    "es_anchor_age_min": 9,
+    "es_contract": "ESH27",
+    "es_minus_spx": 64.49,
+    "spx_per_spy": 10.0123,
+    "anchor_stale": false
+  },
+  "nq": {
+    "ndx": {
+      "call_wall": 26975.5,
+      "call_wall_2": 28207.75,
+      "put_wall": 26153.75,
+      "put_wall_2": 25743.0,
+      "gamma_flip": 27455.0
+    },
+    "qqq": {
+      "call_wall": 26975.5,
+      "call_wall_2": 28207.75,
+      "put_wall": 26153.75,
+      "put_wall_2": 25743.0,
+      "gamma_flip": 27455.0
+    }
+  },
+  "ndx_error": "NDX levels are not computed; NQ levels come from QQQ.",
+  "qqq": {
+    "spot": 634.8849421369433,
+    "call_wall": 650.0,
+    "call_wall_2": 680.0,
+    "put_wall": 630.0,
+    "put_wall_2": 620.0,
+    "gamma_flip": 661.6779044590357,
+    "call_wall_gex_bn": 0.493,
+    "call_wall_2_gex_bn": 0.331,
+    "put_wall_gex_bn": 0.96,
+    "put_wall_2_gex_bn": 0.772,
+    "net_gex_bn": -6.392,
+    "contracts": 6532,
+    "expiries": 29,
+    "oi_total": 14591354,
+    "oi_date": "2026-12-14"
+  },
+  "es": {
+    "spx": {
+      "call_wall": 7064.5,
+      "call_wall_2": 8064.5,
+      "put_wall": 6964.5,
+      "put_wall_2": 6864.5,
+      "gamma_flip": 7391.25
+    },
+    "spy": {
+      "call_wall": 7073.0,
+      "call_wall_2": 7173.25,
+      "put_wall": 6872.75,
+      "put_wall_2": 6973.0,
+      "gamma_flip": 7448.75
+    }
+  },
+  "spx": {
+    "spot": 6930.259765625,
+    "call_wall": 7000.0,
+    "call_wall_2": 8000.0,
+    "put_wall": 6900.0,
+    "put_wall_2": 6800.0,
+    "gamma_flip": 7326.799042781506,
+    "call_wall_gex_bn": 67.519,
+    "call_wall_2_gex_bn": 7.868,
+    "put_wall_gex_bn": 9.1,
+    "put_wall_2_gex_bn": 6.789,
+    "net_gex_bn": -88.597,
+    "contracts": 22819,
+    "expiries": 50,
+    "oi_total": 25769393,
+    "oi_date": "2026-12-14"
+  },
+  "spy": {
+    "spot": 692.1755503077246,
+    "call_wall": 700.0,
+    "call_wall_2": 710.0,
+    "put_wall": 680.0,
+    "put_wall_2": 690.0,
+    "gamma_flip": 737.5319697092535,
+    "call_wall_gex_bn": 0.404,
+    "call_wall_2_gex_bn": 0.286,
+    "put_wall_gex_bn": 1.242,
+    "put_wall_2_gex_bn": 1.126,
+    "net_gex_bn": -13.979,
+    "contracts": 7774,
+    "expiries": 30,
+    "oi_total": 16790490,
+    "oi_date": "2026-12-14"
+  },
+  "notes": "Call wall / put wall = strike above / below spot with the largest call / put dollar gamma, across every expiration; *_2 is the runner-up strike, often nearly tied (compare the *_gex_bn values). Gamma flip = SteelyGamma's estimate of the spot where net dealer gamma (long calls, short puts) crosses zero; other providers' flips differ. Open interest is from the prior session (oi_new = false means it had not yet updated at run time; oi_date, when present, is the session it was counted for). stage premarket (about 08:30 ET) is replaced by stage open (about 09:50 ET), anchored at 09:35. nq.* are the NDX and QQQ levels mapped to the anchor's NQ contract; es.* are the SPX and SPY levels mapped to the anchor's ES contract (es_error instead when they could not be computed). model sg-1 names the method of the levels above. sg2 holds the next method (sg-2), published beside them for comparison: one clock (valued_at), one forward per settlement, levels by expiry bucket (0dte, week, month, later, all), walls above/below spot and anywhere within 10%, the absolute-gamma strike, and the flip under three dealer-position assumptions (A as above; B and C reverse options settling within 7 days); flip_uncertain and flip_band mark where they disagree by more than 0.25% of spot. A premarket anchor_stale = true means the futures price it was estimated from is over 30 minutes old (anchor_at, anchor_age_min). Not trading advice. latest.json: no NDX levels are computed now, so nq.ndx holds the QQQ-based NQ levels (nq_ndx_from = qqq), the same as nq.qqq; ndx_error says NDX is absent."
+}
