@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17-premarket",
+  "updated": "2026-12-17-open",
   "files": [
     "2026-11-20-open.json",
     "2026-11-23-open.json",
@@ -37,6 +37,7 @@
     "2026-12-15-premarket.json",
     "2026-12-16-open.json",
     "2026-12-16-premarket.json",
+    "2026-12-17-open.json",
     "2026-12-17-premarket.json"
   ]
 }
